@@ -93,3 +93,15 @@ Branche principale distribuée : `main`.
 - **LICENCES** : Al Quran Cloud autorise les textes fidèles avec attribution mais les traductions/récitations appartiennent à leurs titulaires. Vérifier droits pour publication par entreprise individuelle, même sans publicité et gratuite.
 - **PERSONNELLE** : préserver com.chk.coran et ses données ; com.sync30.moncoran (public) et com.sync30.moncoran.dev (test) restent distincts.
 - **NON FAIT** : test réel AAB signé, piste interne active, soumission en revue, publication en production.
+
+
+## Promotion et état vérifié — 28 novembre 2026
+
+- **FAIT / VÉRIFIÉ (Google Play Console CHK Browser Local 3)** : l'application publique « Mon Coran – Lire & Écouter » est désormais en **Production**, package `com.sync30.moncoran`, dernière mise à jour indiquée **16/11/2026** ; carte d'accueil : **1 appareil actif mensuel**, acquisition des appareils « – » (chiffre indisponible, ne pas assimiler à zéro).
+- **FAIT / VÉRIFIÉ (fiche publique)** : `https://play.google.com/store/apps/details?id=com.sync30.moncoran` accessible ; nom, éditeur Sync 30 Numérique, catégorie Livres et références, application gratuite sans publicité, abonnement ni achat intégré. Compteur public « 0+ téléchargements » : ne pas convertir en nombre exact.
+- **FAIT (prospection éditoriale via Gmail, 3 confirmations SENT)** : 3 prises de contact individuelles envoyées à AJIB.fr, Oumma.com et Al-Kanz.org, avec le lien Google Play vérifié. Objet : demande d'essai, découverte éditoriale ou modalités de partenariat sans engagement de dépenses. Aucun placement ni retour de ces médias encore confirmé ; aucune campagne publicitaire achetée.
+- **FAIT (site promotionnel)** : commit `bda1d5eacc1fa919b2261698ed17b1eccc38f056` sur `Chasmet/sync30/main`, fichier `applications/mon-coran.html`. Ajout métadonnées Open Graph et Twitter, balisage SoftwareApplication, FAQ sur gratuité/hors connexion/langues, liens de partage WhatsApp et Telegram. **Source GitHub relue** ; déploiement public et indexation/aperçus sociaux à vérifier distinctement.
+- **PRÉCAUTION** : `com.chk.coran` (APK personnel) et `com.sync30.moncoran` (Play) sont deux modules séparés dans le même dépôt ; aucune mutation ni désinstallation de l'APK personnel.
+- **CONFIDENTIALITÉ** : la fiche Play publique déclare collecte et partage de la catégorie « Activité dans l'application ». Les documents d'audit rappellent l'usage de fournisseurs audio/texte tiers. Une vérification ultérieure du trafic réel et de la déclaration reste recommandée ; ne jamais promettre « aucune donnée partagée ».
+- **BLOQUÉ (notes CHK)** : connexion des notes CHK Agent Browser indisponible (« Navigateur hors ligne »), donc journal conservé dans ce fichier pour reprise. Ne pas annoncer la synchronisation des notes Android.
+- **RESTANT À FAIRE** : suivre les réponses des 3 médias ; mesurer les acquisitions via Play Console ; vérifier le site déployé après le commit et les clics sociaux ; préparer des publications courtes et tester leur conversion sans sollicitation abusive ou faux avis.
