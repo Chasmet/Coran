@@ -184,4 +184,11 @@ Branche principale distribuée : `main`.
 - **FAIT / CONTRÔLÉ** : nouvelle inspection CHK Browser Local 3 au sujet du cinquième commentaire X pour `@_sfenj`, publication `https://x.com/_sfenj/status/2127403009986458039`.
 - **ÉTAT RÉEL** : `foreground=false` (application CHK Android en arrière-plan) ; onglet de rédaction de réponse `https://x.com/compose/post` toujours présent et texte déjà saisi ; bouton « Répondre » désactivé ; contrôle de page : `disabled_buttons=3`, `busy_indicators=2`, `dom_blocked_suspected=true`. La réponse n'est **pas vérifiable publiquement** à cette étape. Recherche publique exacte sur le web sans résultat indexé, ce qui ne démontre ni présence ni absence.
 - **MESURE** : maintenir **4/5 réponses vérifiées**, cinquième envoi **INCERTAIN**. Ne pas renouveler le clic risquant un doublon. Aucune autre promotion ni nouveau message envoyé lors du contrôle.
-- **BLOQUÉ / PROCHAINE ACTION** : ouvrir CHK Browser Local 3 au premier plan sur téléphone, charger la discussion ou le profil `@SkypieaC/with_replies`, chercher le commentaire, puis seulement si son absence est confirmée et le brouillon actif décider d'un envoi unique. 
+- **BLOQUÉ / PROCHAINE ACTION** : ouvrir CHK Browser Local 3 au premier plan sur téléphone, charger la discussion ou le profil `@SkypieaC/with_replies`, chercher le commentaire, puis seulement si son absence est confirmée et le brouillon actif décider d'un envoi unique.
+
+
+### Contrôle supplémentaire du 1er décembre 2026 — envoi X encore non confirmé
+- L'utilisateur a demandé de continuer. Nouveau contrôle **CHK Browser Local 3** : moteur accessible, mais `foreground=false` ; onglet sélectionné `https://x.com/compose/post` pour la réponse à `@_sfenj`, non affiché sur le téléphone (`shown=false`).
+- Tentative de lecture publique sans connexion via recherche web : aucune preuve de publication retrouvée ; absence d'indexation ne démontre **pas** que le message n'a pas été envoyé.
+- Contrôle externe alternatif impossible (service tiers TinyFish à crédits insuffisants, aucune opération démarrée). Aucun nouveau clic d'envoi, aucun nouveau message publié ou confirmé dans cette reprise.
+- **Statut maintenu : 4/5 confirmés**. Cinquième publication `https://x.com/_sfenj/status/2127403009986458039` **non confirmée**, brouillon encore présent selon dernier contrôle. Prochaine vérification : remettre CHK Agent Browser Android au premier plan puis chercher `@SkypieaC` dans le fil cible avant toute nouvelle action pour ne pas envoyer de doublon.
