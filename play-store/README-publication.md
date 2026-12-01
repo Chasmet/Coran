@@ -192,3 +192,10 @@ Branche principale distribuée : `main`.
 - Tentative de lecture publique sans connexion via recherche web : aucune preuve de publication retrouvée ; absence d'indexation ne démontre **pas** que le message n'a pas été envoyé.
 - Contrôle externe alternatif impossible (service tiers TinyFish à crédits insuffisants, aucune opération démarrée). Aucun nouveau clic d'envoi, aucun nouveau message publié ou confirmé dans cette reprise.
 - **Statut maintenu : 4/5 confirmés**. Cinquième publication `https://x.com/_sfenj/status/2127403009986458039` **non confirmée**, brouillon encore présent selon dernier contrôle. Prochaine vérification : remettre CHK Agent Browser Android au premier plan puis chercher `@SkypieaC` dans le fil cible avant toute nouvelle action pour ne pas envoyer de doublon.
+
+
+### Contrôle du 1er décembre 2026 — 15 h 08 (France)
+- **FAIT** : à la demande « Continue », nouveau contrôle de la cinquième réponse X `@_sfenj` sur `https://x.com/_sfenj/status/2127403009986458039`.
+- **BLOQUÉ** : CHK Browser Local 3 répond mais `foreground=false` ; la session web courante a été remplacée par des onglets Google Play Console/Gmail/GitHub/Drive, les anciens onglets X ont disparu. Tentative d'ouvrir la publication dans un nouvel onglet : échec « Navigation interrompue · onglet fermé ou sélection modifiée ». Le moteur CHK Agent Browser historique est `online=false`. Recherche publique ne fournit aucune preuve de la publication.
+- **SÉCURITÉ** : aucun clic de soumission réitéré et aucune modification des applications ou de Play Console. **Statut maintenu : 4/5 commentaires X vérifiés, cinquième envoi incertain.**
+- **RESTANT** : récupérer une session Android CHK stable au premier plan, ouvrir le fil et rechercher `@SkypieaC` avant tout nouvel envoi. Ne pas compter comme publication un texte laissé en brouillon ou un clic à résultat inconnu.
